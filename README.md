@@ -22,7 +22,7 @@ A university Digital Image Processing project that walks through a classic compu
 ## Run it
 
 1. Download PH2 and upload it to Google Drive.
-2. Open `Projec_Skin_Cancer_Detection_2023_SE_01.ipynb` in Google Colab.
+2. Open `Skin_Cancer_Detection.ipynb` in Google Colab.
 3. Edit `project_path` (and the dataset paths below it). They are hardcoded to `/content/drive/MyDrive/OEL/...` and will not exist on your Drive.
 4. Run the cells in order: masks, segmentation, feature extraction, training.
 
